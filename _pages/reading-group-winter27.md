@@ -1,6 +1,6 @@
 ---
 layout: page
-permalink: /teaching/
+permalink: /reading-group-winter27/
 title: C&O crypto reading group (fall 2027)
 description:
 nav: false
