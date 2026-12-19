@@ -2,7 +2,7 @@
 layout: page
 permalink: /reading-group-winter27/
 title: C&O crypto reading group (fall 2027)
-description:
+description: C&O crypto reading group for fall 2027
 nav: false
 ---
 
