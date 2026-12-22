@@ -1,14 +1,14 @@
 ---
 layout: page
 permalink: /reading-group-winter27/
-title: C&O crypto reading group (fall 2027)
-description: C&O crypto reading group for fall 2027
+title: C&O crypto reading group (winter 2027)
+description: C&O crypto reading group for winter 2027
 nav: false
 ---
 
-**Time:** TBD
+**Time:** Fridays from 11:00 a.m. to 12:00 p.m.
 
-**Location:** TBD
+**Location:** MC 5501 (Tutte colloquium room)
 
 **Topic:** Security Notions and Models. This can include frameworks of security definitions such as UC, precise modeling of real-world scenarios (multi-user, multi-challenge, leakage), or idealized models such as the Algebraic Isogeny Model.
 
