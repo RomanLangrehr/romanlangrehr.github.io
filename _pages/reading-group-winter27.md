@@ -15,6 +15,7 @@ nav: false
 **Organizers:** [Jonas Janneck](https://jonasjanneck.org/) and Roman Langrehr
 
 **Schedule:**
+
 | Date| Topic|Speakers|
 | ----------- | ----------- |----------- |
 | 22. Jan|||
