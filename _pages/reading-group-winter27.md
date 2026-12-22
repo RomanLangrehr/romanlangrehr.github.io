@@ -14,7 +14,22 @@ nav: false
 
 **Organizers:** [Jonas Janneck](https://jonasjanneck.org/) and Roman Langrehr
 
-**Schedule:** TBD
+**Schedule:**
+| Date| Topic|Speakers|
+| ----------- | ----------- |----------- |
+| 22. Jan|||
+| 29. Jan|||
+| 5. Feb|||
+| 12. Feb|||
+| 19. Feb|No reading group (Reading week)||
+| 26. Feb|||
+| 5. Mar|||
+| 12. Mar|||
+| 19. Mar|||
+| 26. Mar|No reading group (Good Friday)||
+| 2. Apr|||
+| 9. Apr|||
+| 16. Apr|(overflow slot)||
 
 **Topics:**  We encourage everyone to choose their own fitting papers you would like to present or choose one from the example list below. This does not need to be a single paper but can also be a broader subtopic you would like to see a discussion on.
 
