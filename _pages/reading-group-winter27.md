@@ -4,6 +4,7 @@ permalink: /reading-group-winter27/
 title: C&O crypto reading group (winter 2027)
 description: C&O crypto reading group for winter 2027
 nav: false
+pretty_table: true
 ---
 
 **Time:** Fridays from 11:00 a.m. to 12:00 p.m.
